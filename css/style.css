@@ -1,0 +1,147 @@
+/* Importando uma fonte do Google Fonts para um visual mais moderno */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #c51a7a;
+    background-image: linear-gradient(to right, #e61d8c, #a8187e);
+}
+
+.login-container {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+form h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #333;
+    position: relative;
+    display: inline-block;
+}
+
+/* Efeito de destaque no título "Login" */
+form h1 .highlight {
+    position: relative;
+    z-index: 1;
+}
+
+form h1 .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: -5px;
+    right: -5px;
+    height: 15px;
+    background-color: #f72585b3;
+    z-index: -1;
+}
+
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    padding: 10px 0;
+    font-size: 16px;
+    color: #333;
+    background-color: transparent;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-bottom-color: #e61d8c;
+}
+
+.input-group input::placeholder {
+    color: #aaa;
+}
+
+/* O navegador mostra a mensagem "Please fill out this field" automaticamente 
+   quando o atributo 'required' está no input e o campo está vazio no submit. */
+
+.btn-continue {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-image: linear-gradient(to right, #F72585, #B5179E);
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    margin-top: 10px;
+}
+
+.btn-continue:hover {
+    opacity: 0.9;
+}
+
+.separator {
+    text-align: center;
+    margin: 25px 0;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.btn-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    margin-bottom: 15px;
+    transition: opacity 0.3s;
+}
+
+.btn-social:hover {
+    opacity: 0.9;
+}
+
+.btn-social i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.btn-social.twitter {
+    background-color: #1DA1F2;
+    background-image: linear-gradient(to right, #46c1f2, #1da1f2);
+}
+
+.btn-social.facebook {
+    background-color: #4267B2;
+}
+
+.login-container h1 span{
+    text-decoration: underline;
+    text-decoration-color: #c51a7a;
+
+}
